@@ -7,7 +7,6 @@ dependencies:
   - _openmp_mutex=4.5=2_gnu
   - alsa-lib=1.2.8=h166bdaf_0
   - attr=2.5.1=h166bdaf_1
-  - bokeh=3.0.2=pyhd8ed1ab_0
   - brotli=1.0.9=h166bdaf_8
   - brotli-bin=1.0.9=h166bdaf_8
   - bzip2=1.0.8=h7f98852_4
@@ -203,4 +202,3 @@ dependencies:
     - vtk==9.2.2
     - wslink==1.9.1
     - yarl==1.8.2
-prefix: /home/heimc/miniconda3/envs/pgw
